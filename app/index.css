@@ -1,0 +1,186 @@
+.container {
+  background-color: #f6f8fa;
+
+  width: 100%;
+
+  height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: linear-gradient(-45deg, #d17357, #d83171, #2e98d1, #454545);
+
+  background-size: 400% 400%;
+
+  animation: gradient 10s ease infinite;
+}
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.box {
+  background-color: #ffffff;
+
+  width: 370px;
+
+  min-height: 300px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: flex-start;
+
+  align-items: center;
+
+  padding: 20px;
+
+  border-radius: 12px;
+
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+}
+
+.inputRow {
+  display: flex;
+
+  gap: 12px;
+
+  margin-bottom: 20px;
+
+  width: 100%;
+}
+
+input[type="text"] {
+  flex: 1;
+
+  padding: 8px 12px;
+
+  border: 1px solid #4f4f4f;
+
+  border-radius: 6px;
+
+  font-size: 14px;
+}
+
+button {
+  padding: 8px 14px;
+
+  border: none;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  background: #2563eb;
+
+  color: #fff;
+
+  font-weight: 500;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.tabs {
+  display: flex;
+
+  gap: 8px;
+
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  flex: 1;
+
+  background: #f3f4f6;
+
+  color: #374151;
+}
+
+.tabs button.active {
+  background: #2563eb;
+
+  color: #ffffff;
+}
+
+.tasks {
+  width: 100%;
+}
+
+.task {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 10px;
+
+  border-bottom: 1px solid #eee;
+
+  padding-bottom: 6px;
+}
+
+.task input {
+  margin-right: 8px;
+}
+
+.task .done {
+  text-decoration: line-through;
+
+  color: #6b7280;
+}
+
+.delete {
+  background: transparent;
+
+  color: #ef4444;
+
+  font-weight: 600;
+}
+
+.delete:hover {
+  color: #dc2626;
+}
+
+.footer {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  width: 100%;
+
+  margin-top: 10px;
+
+  font-size: 13px;
+
+  color: #555;
+}
+
+.clear {
+  background: transparent;
+
+  color: #ef4444;
+
+  font-size: 13px;
+}
